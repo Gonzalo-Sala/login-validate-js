@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <form id="form1" novalidate>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required autocomplete="off">
+        <div id="emailError" class="error"></div>
+        
+        <label for="password">password:</label>
+        <input type="password" name="password" id="password" required autocomplete="off">
+        <span id="show-hide"><i class="bx bx-hide" id="icon-password"></i></span>
+        <div id="passwordError" class="error"></div>
+
+        <label for="confirmPassword">Confirm password:</label>
+        <input type="password" name="confirmPassword" id="confirmPassword" required autocomplete="off">
+        <span id="show-hide2"><i class="bx bx-hide" id="icon-confirm"></i></span>
+        <div id="confirmPasswordError" class="error"></div>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>

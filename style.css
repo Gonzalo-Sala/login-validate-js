@@ -1,0 +1,83 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d8f0ac;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+form{
+    margin: 100px;
+    background-color: rgb(224, 221, 221);
+    width: 50vh;
+    height:30vh;
+    padding-left: 73px;
+    display: flexbox;
+    align-content: center;
+    border-radius: 50px;
+    border: 3px black solid;
+    box-shadow: 3px 3px 10px black;
+}
+
+label{
+    display: block;
+}
+
+input[type="password"],input[type="email"],input[type="text"]{
+    width: 80%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]{
+    width: 81.7%;
+    height: 30px;
+    margin-top: 10px;
+    background-color: rgb(202, 245, 138);
+    transition: all 0.5s ease;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+
+input[type="email"]:focus{
+    background-color: rgb(219, 217, 217);
+}
+
+input[type="password"]:focus{
+    background-color: rgb(219, 217, 217);
+}
+
+.error{
+    color: red;
+    font-size: 10px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+#show-hide{
+    cursor: pointer;
+}
+
+#show-hide2{
+    cursor: pointer;
+}
+
+.bx{
+    color: black;
+    transition: 0.3s all ease;
+}
+
+.bx:hover{
+    color: grey;
+}
